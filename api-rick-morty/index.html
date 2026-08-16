@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Rick and Morty — Personajes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Rick & Morty</h1>
+        <p class="lead">Explora personajes — tarjetas con foto, estado y más.</p>
+    </header>
+
+    <main class="wrap">
+        <section id="grid" class="grid" aria-live="polite"></section>
+
+        <div class="actions">
+            <button id="loadMore" class="btn">Cargar más</button>
+            <p id="status" class="status" aria-hidden="true"></p>
+        </div>
+    </main>
+
+    <footer class="footer">Datos desde <a href="https://rickandmortyapi.com/" target="_blank" rel="noopener">Rick and Morty API</a></footer>
+
+    <script src="apiRM.js" defer></script>
+</body>
+</html>
